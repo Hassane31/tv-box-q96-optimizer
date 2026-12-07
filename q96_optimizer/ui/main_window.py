@@ -19,6 +19,7 @@ from PySide6.QtWidgets import (
 )
 
 from ..adb_client import AdbClient, AdbDisconnectedError, AdbNotFoundError
+from ..apk_service import ApkService
 from ..config import APP_NAME, APP_VERSION, DEFAULT_RAM_POLL_INTERVAL_MS
 from ..device_service import DeviceService
 from ..models import (
@@ -29,13 +30,16 @@ from ..models import (
     DeviceInfo,
     MemoryStats,
 )
+from ..remote_service import RemoteService
 from ..workers import AdbWorker
+from .apk_manager_page import ApkManagerPage
 from .app_manager_page import AppManagerPage
 from .dashboard_page import DashboardPage
 from .device_control_page import DeviceControlPage
 from .icons import make_icon
 from .optimize_page import OptimizePage
 from .ram_monitor_page import RamMonitorPage
+from .remote_page import RemotePage
 from .widgets import StatusPill
 
 logger = logging.getLogger(__name__)
@@ -54,6 +58,8 @@ class MainWindow(QMainWindow):
 
         self.adb = AdbClient()
         self.service = DeviceService(self.adb)
+        self.apk_service = ApkService(self.adb)
+        self.remote_service = RemoteService(self.adb)
         self.thread_pool = QThreadPool.globalInstance()
 
         self._active_serial: str | None = None
@@ -106,9 +112,11 @@ class MainWindow(QMainWindow):
         nav_specs = [
             ("Dashboard", "dashboard"),
             ("RAM Monitor", "ram"),
-            ("Application Manager", "apps"),
+            ("App Manager", "apps"),
+            ("APK Installer", "apk"),
+            ("Virtual Remote", "remote"),
             ("Quick Optimize", "optimize"),
-            ("Device Control", "device"),
+            ("Settings", "settings"),
         ]
         for idx, (label, icon_name) in enumerate(nav_specs):
             btn = QPushButton(f"  {label}")
@@ -170,6 +178,8 @@ class MainWindow(QMainWindow):
         self.dashboard_page = DashboardPage()
         self.ram_page = RamMonitorPage()
         self.apps_page = AppManagerPage()
+        self.apk_page = ApkManagerPage()
+        self.remote_page = RemotePage()
         self.optimize_page = OptimizePage()
         self.device_page = DeviceControlPage()
 
@@ -177,6 +187,8 @@ class MainWindow(QMainWindow):
             self.dashboard_page,
             self.ram_page,
             self.apps_page,
+            self.apk_page,
+            self.remote_page,
             self.optimize_page,
             self.device_page,
         ):
@@ -200,6 +212,14 @@ class MainWindow(QMainWindow):
         self.ram_page.auto_refresh_toggled.connect(self._on_auto_refresh_toggled)
         self.apps_page.refresh_requested.connect(self.load_apps)
         self.apps_page.force_stop_requested.connect(self.force_stop_apps)
+        self.apps_page.launch_requested.connect(self.launch_app)
+        self.apk_page.install_requested.connect(self.install_apk)
+        self.apk_page.refresh_apps_requested.connect(self.load_apps)
+        self.apk_page.launch_app_requested.connect(self.launch_app)
+        self.remote_page.key_requested.connect(self.send_remote_key)
+        self.remote_page.text_requested.connect(self.send_remote_text)
+        self.remote_page.tap_requested.connect(self.send_remote_tap)
+        self.remote_page.swipe_requested.connect(self.send_remote_swipe)
         self.optimize_page.refresh_requested.connect(self.load_animations)
         self.optimize_page.disable_animations_requested.connect(lambda: self.apply_animation_scale(0.0))
         self.optimize_page.restore_animations_requested.connect(lambda: self.apply_animation_scale(1.0))
@@ -218,11 +238,13 @@ class MainWindow(QMainWindow):
         headings = [
             "Overview",
             "Live RAM Telemetry",
-            "Application Manager",
+            "App Manager",
+            "APK Installer & Launcher",
+            "Virtual Android TV Remote",
             "Quick Optimize",
-            "Device Control & ADB Audit",
+            "Settings & Device Control",
         ]
-        icon_names = ["dashboard", "ram", "apps", "optimize", "device"]
+        icon_names = ["dashboard", "ram", "apps", "apk", "remote", "optimize", "settings"]
         self.page_heading.setText(headings[index])
 
         for idx, btn in enumerate(self._nav_buttons):
@@ -236,9 +258,9 @@ class MainWindow(QMainWindow):
         self.stack.setCurrentIndex(index)
         self._animate_page_fade(target)
 
-        if index == 2 and not self._apps_loaded and self._active_serial:
+        if index in (2, 3) and not self._apps_loaded and self._active_serial:
             self.load_apps()
-        elif index == 3 and not self._anim_loaded and self._active_serial:
+        elif index == 5 and not self._anim_loaded and self._active_serial:
             self.load_animations()
 
     def _animate_page_fade(self, widget: QWidget) -> None:
@@ -346,6 +368,13 @@ class MainWindow(QMainWindow):
             self.device_page.set_connection_state(
                 True, f"Connected to {info.model} at {dev.serial} ({info.android_display_version})"
             )
+            res_str = info.override_resolution or info.physical_resolution
+            if "x" in res_str:
+                try:
+                    w_str, h_str = res_str.lower().split("x", 1)
+                    self.remote_page.set_screen_resolution(int(w_str), int(h_str))
+                except ValueError:
+                    pass
             self._set_footer(f"Connected to {info.model} ({dev.serial}).")
 
             # Also refresh secondary pages in the background once connected
@@ -398,17 +427,23 @@ class MainWindow(QMainWindow):
         if not serial:
             return
         self.apps_page.set_busy(True)
+        self.apk_page.set_busy(True)
         self._set_footer("Loading installed third-party packages...")
 
         def on_done(apps: list[AppInfo]) -> None:
             self._apps_loaded = True
             self.apps_page.set_apps(apps)
+            self.apk_page.set_apps(apps)
             self._set_footer(f"Loaded {len(apps)} third-party applications.")
+
+        def on_finish() -> None:
+            self.apps_page.set_busy(False)
+            self.apk_page.set_busy(False)
 
         self._run_async(
             lambda: self.service.list_third_party_apps(serial),
             on_done,
-            on_finished=lambda: self.apps_page.set_busy(False),
+            on_finished=on_finish,
         )
 
     def force_stop_apps(self, packages: list[str]) -> None:
@@ -568,4 +603,153 @@ class MainWindow(QMainWindow):
             lambda: self.service.reboot_device(serial),
             on_done,
             on_finished=lambda: self.device_page.set_busy(False),
+        )
+
+    # --- APK Installer & App Launcher ---
+
+    def install_apk(self, apk_path: str, replace_existing: bool) -> None:
+        serial = self._active_serial
+        if not serial:
+            QMessageBox.warning(self, "Not Connected", "Connect to Q96 Max before installing an APK.")
+            return
+        self.apk_page.set_busy(True)
+        mode_str = "adb install -r" if replace_existing else "adb install"
+        self.apk_page.set_install_progress(True, f"Starting `{mode_str}` for {apk_path}...")
+        self._set_footer(f"Installing APK via {mode_str}...")
+
+        def on_done(payload: tuple[bool, str]) -> None:
+            ok, output = payload
+            self.apk_page.set_install_progress(False, output)
+            if ok:
+                self._set_footer("APK installation succeeded.")
+                QMessageBox.information(self, "APK Installed", f"Installation succeeded.\n\n{output}")
+                self.load_apps()
+            else:
+                self._set_footer("APK installation failed.")
+                QMessageBox.warning(self, "APK Installation Failed", output)
+
+        def on_err(exc: Exception, tb: str) -> None:
+            self.apk_page.set_install_progress(False, f"Error: {exc}")
+            self._handle_worker_error(exc, tb)
+
+        self._run_async(
+            lambda: self.apk_service.install_apk(serial, apk_path, replace_existing=replace_existing),
+            on_done,
+            on_error=on_err,
+            on_finished=lambda: self.apk_page.set_busy(False),
+        )
+
+    def launch_app(self, package_name: str) -> None:
+        serial = self._active_serial
+        if not serial:
+            QMessageBox.warning(self, "Not Connected", "Connect to Q96 Max first.")
+            return
+        self._set_footer(f"Launching {package_name} on Q96 Max...")
+
+        def on_done(payload: tuple[bool, str]) -> None:
+            ok, output = payload
+            if ok:
+                self._set_footer(f"Launched {package_name}.")
+                self.apk_page.install_output.appendPlainText(output)
+                self.load_apps()
+            else:
+                self._set_footer(f"Launch failed for {package_name}.")
+                QMessageBox.warning(self, "Launch Failed", output)
+
+        self._run_async(
+            lambda: self.apk_service.launch_app(serial, package_name),
+            on_done,
+        )
+
+    # --- Virtual Android TV Remote ---
+
+    def send_remote_key(self, action: str) -> None:
+        serial = self._active_serial
+        if not serial:
+            self.remote_page.set_feedback("Disconnected: connect Q96 Max first.", error=True)
+            return
+        self.remote_page.set_feedback(f"Sending key: {action}...")
+
+        def on_done(spec) -> None:
+            msg = f"Sent {spec.label} (KEYCODE {spec.keycode})"
+            self.remote_page.set_feedback(msg)
+            self._set_footer(msg)
+
+        def on_err(exc: Exception, tb: str) -> None:
+            self.remote_page.set_feedback(f"Key failed: {exc}", error=True)
+            self._handle_worker_error(exc, tb)
+
+        self._run_async(
+            lambda: self.remote_service.send_key(serial, action),
+            on_done,
+            on_error=on_err,
+        )
+
+    def send_remote_text(self, text: str) -> None:
+        serial = self._active_serial
+        if not serial:
+            self.remote_page.set_feedback("Disconnected: connect Q96 Max first.", error=True)
+            return
+        self.remote_page.set_feedback("Sending text to Android...")
+
+        def on_done(sent_text: str) -> None:
+            self.remote_page.text_input.clear()
+            msg = f"Typed {len(sent_text)} char(s) on Q96 Max."
+            self.remote_page.set_feedback(msg)
+            self._set_footer(msg)
+
+        def on_err(exc: Exception, tb: str) -> None:
+            self.remote_page.set_feedback(f"Text input failed: {exc}", error=True)
+            self._handle_worker_error(exc, tb)
+
+        self._run_async(
+            lambda: self.remote_service.send_text(serial, text),
+            on_done,
+            on_error=on_err,
+        )
+
+    def send_remote_tap(self, x: int, y: int, source: str) -> None:
+        serial = self._active_serial
+        if not serial:
+            self.remote_page.set_feedback("Disconnected: connect Q96 Max first.", error=True)
+            return
+
+        def on_done(coords: tuple[int, int]) -> None:
+            msg = f"Sent {source} tap at ({coords[0]}, {coords[1]})"
+            self.remote_page.set_feedback(msg)
+            self._set_footer(msg)
+
+        def on_err(exc: Exception, tb: str) -> None:
+            self.remote_page.set_feedback(f"Tap failed: {exc}", error=True)
+            self._handle_worker_error(exc, tb)
+
+        self._run_async(
+            lambda: self.remote_service.send_tap(serial, x, y, source=source),
+            on_done,
+            on_error=on_err,
+        )
+
+    def send_remote_swipe(
+        self, x1: int, y1: int, x2: int, y2: int, duration_ms: int, source: str
+    ) -> None:
+        serial = self._active_serial
+        if not serial:
+            self.remote_page.set_feedback("Disconnected: connect Q96 Max first.", error=True)
+            return
+
+        def on_done(coords: tuple[int, int, int, int]) -> None:
+            msg = f"Sent {source} swipe ({coords[0]},{coords[1]}) → ({coords[2]},{coords[3]})"
+            self.remote_page.set_feedback(msg)
+            self._set_footer(msg)
+
+        def on_err(exc: Exception, tb: str) -> None:
+            self.remote_page.set_feedback(f"Swipe failed: {exc}", error=True)
+            self._handle_worker_error(exc, tb)
+
+        self._run_async(
+            lambda: self.remote_service.send_swipe(
+                serial, x1, y1, x2, y2, duration_ms=duration_ms, source=source
+            ),
+            on_done,
+            on_error=on_err,
         )

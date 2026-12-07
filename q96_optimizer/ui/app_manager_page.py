@@ -28,6 +28,7 @@ class AppManagerPage(QWidget):
 
     refresh_requested = Signal()
     force_stop_requested = Signal(list)
+    launch_requested = Signal(str)
 
     def __init__(self, parent: QWidget | None = None) -> None:
         super().__init__(parent)
@@ -73,6 +74,12 @@ class AppManagerPage(QWidget):
         self.clear_sel_btn = QPushButton("Clear Selection")
         self.clear_sel_btn.clicked.connect(self._clear_selection)
 
+        self.launch_btn = QPushButton("Launch Selected")
+        self.launch_btn.setProperty("variant", "secondary")
+        self.launch_btn.setIcon(make_icon("play", "#93C5FD", 15))
+        self.launch_btn.setEnabled(False)
+        self.launch_btn.clicked.connect(self._on_launch_clicked)
+
         self.force_stop_btn = QPushButton("Force Stop Selected (0)")
         self.force_stop_btn.setProperty("variant", "danger")
         self.force_stop_btn.setIcon(make_icon("power", "#FCA5A5", 16))
@@ -82,6 +89,7 @@ class AppManagerPage(QWidget):
         toolbar.addWidget(self.search_input, stretch=1)
         toolbar.addWidget(self.select_all_btn)
         toolbar.addWidget(self.clear_sel_btn)
+        toolbar.addWidget(self.launch_btn)
         toolbar.addWidget(self.force_stop_btn)
         root.addLayout(toolbar)
 
@@ -186,6 +194,12 @@ class AppManagerPage(QWidget):
         count = len(self._selected_apps())
         self.force_stop_btn.setText(f"Force Stop Selected ({count})")
         self.force_stop_btn.setEnabled(count > 0)
+        self.launch_btn.setEnabled(count == 1)
+
+    def _on_launch_clicked(self) -> None:
+        selected = self._selected_apps()
+        if len(selected) == 1:
+            self.launch_requested.emit(selected[0].package_name)
 
     def _select_visible(self) -> None:
         self.table.blockSignals(True)
@@ -239,5 +253,6 @@ class AppManagerPage(QWidget):
         self.refresh_btn.setEnabled(not busy)
         if busy:
             self.force_stop_btn.setEnabled(False)
+            self.launch_btn.setEnabled(False)
         else:
             self._update_selection_count()

@@ -1,0 +1,710 @@
+2026-12-07 21:08:46 [INFO] q96_optimizer.adb_client: ADB [7 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:08:46 [INFO] q96_optimizer.adb_client: ADB [6 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:08:46 [INFO] q96_optimizer.adb_client: ADB [102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell getprop
+2026-12-07 21:08:47 [INFO] q96_optimizer.adb_client: ADB [1060 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm size
+2026-12-07 21:08:48 [INFO] q96_optimizer.adb_client: ADB [1055 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm density
+2026-12-07 21:08:48 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:08:48 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:08:49 [INFO] q96_optimizer.adb_client: ADB [100 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:08:49 [INFO] q96_optimizer.adb_client: ADB [1076 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:08:49 [INFO] q96_optimizer.adb_client: ADB [1081 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:08:49 [INFO] q96_optimizer.adb_client: ADB [102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:08:49 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:08:51 [INFO] q96_optimizer.adb_client: ADB [1053 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:08:51 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:08:54 [INFO] q96_optimizer.adb_client: ADB [52 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:08:58 [INFO] q96_optimizer.adb_client: ADB [160 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:00 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:03 [INFO] q96_optimizer.adb_client: ADB [132 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:06 [INFO] q96_optimizer.adb_client: ADB [121 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:09 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:11 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:12 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:15 [INFO] q96_optimizer.adb_client: ADB [123 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:18 [INFO] q96_optimizer.adb_client: ADB [82 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:21 [INFO] q96_optimizer.adb_client: ADB [43 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:24 [INFO] q96_optimizer.adb_client: ADB [98 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:27 [INFO] q96_optimizer.adb_client: ADB [99 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:30 [INFO] q96_optimizer.adb_client: ADB [99 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:33 [INFO] q96_optimizer.adb_client: ADB [85 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:37 [INFO] q96_optimizer.adb_client: ADB [146 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:39 [INFO] q96_optimizer.adb_client: ADB [78 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:42 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:45 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:48 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:51 [INFO] q96_optimizer.adb_client: ADB [78 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:54 [INFO] q96_optimizer.adb_client: ADB [118 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:09:57 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:00 [INFO] q96_optimizer.adb_client: ADB [87 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:03 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:06 [INFO] q96_optimizer.adb_client: ADB [96 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:09 [INFO] q96_optimizer.adb_client: ADB [76 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:12 [INFO] q96_optimizer.adb_client: ADB [114 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:16 [INFO] q96_optimizer.adb_client: ADB [179 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:19 [INFO] q96_optimizer.adb_client: ADB [171 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:21 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:24 [INFO] q96_optimizer.adb_client: ADB [89 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:28 [INFO] q96_optimizer.adb_client: ADB [405 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:31 [INFO] q96_optimizer.adb_client: ADB [153 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:33 [INFO] q96_optimizer.adb_client: ADB [132 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:36 [INFO] q96_optimizer.adb_client: ADB [89 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:39 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:42 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:45 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:48 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:51 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:54 [INFO] q96_optimizer.adb_client: ADB [132 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:10:57 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:00 [INFO] q96_optimizer.adb_client: ADB [82 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:03 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:06 [INFO] q96_optimizer.adb_client: ADB [100 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:09 [INFO] q96_optimizer.adb_client: ADB [74 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:12 [INFO] q96_optimizer.adb_client: ADB [89 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:15 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:18 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:21 [INFO] q96_optimizer.adb_client: ADB [92 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:25 [INFO] q96_optimizer.adb_client: ADB [140 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:27 [INFO] q96_optimizer.adb_client: ADB [93 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:30 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:33 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:36 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:39 [INFO] q96_optimizer.adb_client: ADB [75 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:42 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:45 [INFO] q96_optimizer.adb_client: ADB [86 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:48 [INFO] q96_optimizer.adb_client: ADB [97 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:51 [INFO] q96_optimizer.adb_client: ADB [70 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:54 [INFO] q96_optimizer.adb_client: ADB [100 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:11:57 [INFO] q96_optimizer.adb_client: ADB [135 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:00 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:03 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:06 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:09 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:12 [INFO] q96_optimizer.adb_client: ADB [53 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:15 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:18 [INFO] q96_optimizer.adb_client: ADB [65 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:21 [INFO] q96_optimizer.adb_client: ADB [94 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:24 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:28 [INFO] q96_optimizer.adb_client: ADB [160 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:30 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:33 [INFO] q96_optimizer.adb_client: ADB [91 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:36 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:39 [INFO] q96_optimizer.adb_client: ADB [73 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:42 [INFO] q96_optimizer.adb_client: ADB [69 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:45 [INFO] q96_optimizer.adb_client: ADB [64 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:48 [INFO] q96_optimizer.adb_client: ADB [131 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:51 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:54 [INFO] q96_optimizer.adb_client: ADB [86 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:12:57 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:01 [INFO] q96_optimizer.adb_client: ADB [139 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:03 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:06 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:09 [INFO] q96_optimizer.adb_client: ADB [91 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:12 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:15 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:18 [INFO] q96_optimizer.adb_client: ADB [115 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:21 [INFO] q96_optimizer.adb_client: ADB [118 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:24 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:28 [INFO] q96_optimizer.adb_client: ADB [156 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:30 [INFO] q96_optimizer.adb_client: ADB [89 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:33 [INFO] q96_optimizer.adb_client: ADB [52 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:36 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:39 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:42 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:45 [INFO] q96_optimizer.adb_client: ADB [69 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:49 [INFO] q96_optimizer.adb_client: ADB [154 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:51 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:54 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:13:57 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:00 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:03 [INFO] q96_optimizer.adb_client: ADB [125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:06 [INFO] q96_optimizer.adb_client: ADB [112 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:09 [INFO] q96_optimizer.adb_client: ADB [64 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:12 [INFO] q96_optimizer.adb_client: ADB [56 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:15 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:18 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:22 [INFO] q96_optimizer.adb_client: ADB [140 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:25 [INFO] q96_optimizer.adb_client: ADB [178 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:27 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:30 [INFO] q96_optimizer.adb_client: ADB [93 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:33 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:37 [INFO] q96_optimizer.adb_client: ADB [136 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:39 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:42 [INFO] q96_optimizer.adb_client: ADB [93 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:45 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:48 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:51 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:54 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:14:57 [INFO] q96_optimizer.adb_client: ADB [93 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:00 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:03 [INFO] q96_optimizer.adb_client: ADB [99 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:06 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:09 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:12 [INFO] q96_optimizer.adb_client: ADB [130 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:15 [INFO] q96_optimizer.adb_client: ADB [70 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:19 [INFO] q96_optimizer.adb_client: ADB [151 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:21 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:24 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:27 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:30 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:33 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:36 [INFO] q96_optimizer.adb_client: ADB [72 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:39 [INFO] q96_optimizer.adb_client: ADB [117 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:42 [INFO] q96_optimizer.adb_client: ADB [57 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:45 [INFO] q96_optimizer.adb_client: ADB [114 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:48 [INFO] q96_optimizer.adb_client: ADB [64 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:51 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:54 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:15:57 [INFO] q96_optimizer.adb_client: ADB [124 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:00 [INFO] q96_optimizer.adb_client: ADB [86 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:03 [INFO] q96_optimizer.adb_client: ADB [78 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:06 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:09 [INFO] q96_optimizer.adb_client: ADB [50 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:12 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:15 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:18 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:21 [INFO] q96_optimizer.adb_client: ADB [107 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:24 [INFO] q96_optimizer.adb_client: ADB [43 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:27 [INFO] q96_optimizer.adb_client: ADB [45 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:30 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:33 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:36 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:39 [INFO] q96_optimizer.adb_client: ADB [118 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:42 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:45 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:48 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:51 [INFO] q96_optimizer.adb_client: ADB [119 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:54 [INFO] q96_optimizer.adb_client: ADB [104 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:16:57 [INFO] q96_optimizer.adb_client: ADB [117 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:17:00 [INFO] q96_optimizer.adb_client: ADB [43 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:17:03 [INFO] q96_optimizer.adb_client: ADB [45 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:17:06 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:17:09 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:03 [INFO] q96_optimizer.adb_client: ADB [7 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:18:03 [INFO] q96_optimizer.adb_client: ADB [9 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:18:04 [INFO] q96_optimizer.adb_client: ADB [388 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell getprop
+2026-12-07 21:18:06 [INFO] q96_optimizer.adb_client: ADB [2076 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm size
+2026-12-07 21:18:08 [INFO] q96_optimizer.adb_client: ADB [1722 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm density
+2026-12-07 21:18:08 [INFO] q96_optimizer.adb_client: ADB [261 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:18:08 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:09 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:10 [INFO] q96_optimizer.adb_client: ADB [1774 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:18:10 [INFO] q96_optimizer.adb_client: ADB [147 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:18:10 [INFO] q96_optimizer.adb_client: ADB [146 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:18:10 [INFO] q96_optimizer.adb_client: ADB [2125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:18:12 [INFO] q96_optimizer.adb_client: ADB [1717 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:18:12 [INFO] q96_optimizer.adb_client: ADB [237 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:15 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:17 [INFO] q96_optimizer.adb_client: ADB [1942 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 780 438 879 435 140
+2026-12-07 21:18:18 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:21 [INFO] q96_optimizer.adb_client: ADB [302 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:22 [INFO] q96_optimizer.adb_client: ADB [2033 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 4
+2026-12-07 21:18:24 [INFO] q96_optimizer.adb_client: ADB [104 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:27 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:30 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:33 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:35 [INFO] q96_optimizer.adb_client: ADB [115 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:36 [INFO] q96_optimizer.adb_client: ADB [112 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:39 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:42 [INFO] q96_optimizer.adb_client: ADB [37 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:45 [INFO] q96_optimizer.adb_client: ADB [162 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:48 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:51 [INFO] q96_optimizer.adb_client: ADB [60 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:54 [INFO] q96_optimizer.adb_client: ADB [43 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:57 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:18:57 [INFO] q96_optimizer.adb_client: ADB [1856 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global window_animation_scale 0.0
+2026-12-07 21:18:59 [INFO] q96_optimizer.adb_client: ADB [1312 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global transition_animation_scale 0.0
+2026-12-07 21:19:00 [INFO] q96_optimizer.adb_client: ADB [1339 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global animator_duration_scale 0.0
+2026-12-07 21:19:00 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:01 [INFO] q96_optimizer.adb_client: ADB [1386 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:19:03 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:06 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:09 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:12 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:15 [INFO] q96_optimizer.adb_client: ADB [32 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:18 [INFO] q96_optimizer.adb_client: ADB [53 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:21 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:21 [INFO] q96_optimizer.adb_client: ADB [1428 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 1008 341 635 345 140
+2026-12-07 21:19:23 [INFO] q96_optimizer.adb_client: ADB [1590 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 635 345 1362 591 275
+2026-12-07 21:19:24 [INFO] q96_optimizer.adb_client: ADB [99 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:27 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:30 [INFO] q96_optimizer.adb_client: ADB [1471 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 1114 347 990 419 140
+2026-12-07 21:19:30 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:32 [INFO] q96_optimizer.adb_client: ADB [1420 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 1123 502 1169 474 140
+2026-12-07 21:19:33 [INFO] q96_optimizer.adb_client: ADB [50 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:35 [INFO] q96_optimizer.adb_client: ADB [1480 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen swipe 1274 631 1140 610 140
+2026-12-07 21:19:36 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:39 [INFO] q96_optimizer.adb_client: ADB [112 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:41 [INFO] q96_optimizer.adb_client: ADB [1306 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen tap 1286 495
+2026-12-07 21:19:42 [INFO] q96_optimizer.adb_client: ADB [245 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:45 [INFO] q96_optimizer.adb_client: ADB [137 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:48 [INFO] q96_optimizer.adb_client: ADB [46 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:51 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:53 [INFO] q96_optimizer.adb_client: ADB [1917 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:19:54 [INFO] q96_optimizer.adb_client: ADB [57 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:19:57 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:00 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:03 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:08 [INFO] q96_optimizer.adb_client: ADB [46 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:08 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:08 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:10 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:10 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:11 [INFO] q96_optimizer.adb_client: ADB [119 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:14 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:17 [INFO] q96_optimizer.adb_client: ADB [3261 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:20:17 [INFO] q96_optimizer.adb_client: ADB [45 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:20 [INFO] q96_optimizer.adb_client: ADB [68 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:20 [INFO] q96_optimizer.adb_client: ADB [1625 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 22
+2026-12-07 21:20:23 [INFO] q96_optimizer.adb_client: ADB [40 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:24 [INFO] q96_optimizer.adb_client: ADB [2000 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 22
+2026-12-07 21:20:26 [INFO] q96_optimizer.adb_client: ADB [115 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:29 [INFO] q96_optimizer.adb_client: ADB [127 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:32 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:34 [INFO] q96_optimizer.adb_client: ADB [1264 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 22
+2026-12-07 21:20:35 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:37 [INFO] q96_optimizer.adb_client: ADB [1470 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:20:39 [INFO] q96_optimizer.adb_client: ADB [500 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:41 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:44 [INFO] q96_optimizer.adb_client: ADB [2137 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:20:45 [INFO] q96_optimizer.adb_client: ADB [311 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:47 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:50 [INFO] q96_optimizer.adb_client: ADB [2162 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:20:50 [INFO] q96_optimizer.adb_client: ADB [52 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:54 [INFO] q96_optimizer.adb_client: ADB [251 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:57 [INFO] q96_optimizer.adb_client: ADB [252 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:20:59 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:03 [INFO] q96_optimizer.adb_client: ADB [239 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:05 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:08 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:12 [INFO] q96_optimizer.adb_client: ADB [854 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:12 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:21:12 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 25
+2026-12-07 21:21:15 [INFO] q96_optimizer.adb_client: ADB [338 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:16 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:21:16 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 25
+2026-12-07 21:21:17 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:20 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:21:20 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 25
+2026-12-07 21:21:21 [INFO] q96_optimizer.adb_client: ADB [187 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:24 [INFO] q96_optimizer.adb_client: ADB [138 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:27 [INFO] q96_optimizer.adb_client: ADB [422 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:30 [INFO] q96_optimizer.adb_client: ADB [256 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:32 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:35 [INFO] q96_optimizer.adb_client: ADB [75 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:38 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:41 [INFO] q96_optimizer.adb_client: ADB [71 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:45 [INFO] q96_optimizer.adb_client: ADB [369 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:47 [INFO] q96_optimizer.adb_client: ADB [78 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:50 [INFO] q96_optimizer.adb_client: ADB [116 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:53 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:21:56 [INFO] q96_optimizer.adb_client: ADB [73 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:00 [INFO] q96_optimizer.adb_client: ADB [521 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:03 [INFO] q96_optimizer.adb_client: ADB [262 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:05 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:09 [INFO] q96_optimizer.adb_client: ADB [441 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:12 [INFO] q96_optimizer.adb_client: ADB [397 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:15 [INFO] q96_optimizer.adb_client: ADB [417 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:18 [INFO] q96_optimizer.adb_client: ADB [272 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:20 [INFO] q96_optimizer.adb_client: ADB [64 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:24 [INFO] q96_optimizer.adb_client: ADB [514 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:26 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 82
+2026-12-07 21:22:26 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 82
+2026-12-07 21:22:27 [INFO] q96_optimizer.adb_client: ADB [364 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:28 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:22:28 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 3
+2026-12-07 21:22:30 [INFO] q96_optimizer.adb_client: ADB [980 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:33 [INFO] q96_optimizer.adb_client: ADB [644 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:34 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:22:34 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 3
+2026-12-07 21:22:36 [INFO] q96_optimizer.adb_client: ADB [156 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:39 [INFO] q96_optimizer.adb_client: ADB [977 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:42 [INFO] q96_optimizer.adb_client: ADB [247 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:43 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:22:43 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 3
+2026-12-07 21:22:45 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:22:45 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 3
+2026-12-07 21:22:45 [INFO] q96_optimizer.adb_client: ADB [624 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:22:47 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen tap 1389 532
+2026-12-07 21:22:47 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input touchscreen tap 1389 532
+2026-12-07 21:22:48 [INFO] q96_optimizer.adb_client: ADB [237 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:03 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input touchscreen tap 665 518
+2026-12-07 21:23:25 [INFO] q96_optimizer.adb_client: ADB [7 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:23:25 [INFO] q96_optimizer.adb_client: ADB [7 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:23:25 [INFO] q96_optimizer.adb_client: ADB [419 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell getprop
+2026-12-07 21:23:31 [INFO] q96_optimizer.adb_client: ADB [6125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm size
+2026-12-07 21:23:36 [INFO] q96_optimizer.adb_client: ADB [5275 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm density
+2026-12-07 21:23:37 [INFO] q96_optimizer.adb_client: ADB [759 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:23:37 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:40 [INFO] q96_optimizer.adb_client: ADB [573 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:43 [INFO] q96_optimizer.adb_client: ADB [492 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:46 [INFO] q96_optimizer.adb_client: ADB [169 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:47 [WARNING] q96_optimizer.adb_client: ADB timeout (10s): /usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:23:47 [WARNING] q96_optimizer.adb_client: ADB timeout (10s): /usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:23:47 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 10s: shell pm list packages -f -3
+2026-12-07 21:23:47 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 10s: shell settings list global
+2026-12-07 21:23:47 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:23:47 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 3
+2026-12-07 21:23:48 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:52 [INFO] q96_optimizer.adb_client: ADB [601 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:55 [INFO] q96_optimizer.adb_client: ADB [226 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:23:56 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 82
+2026-12-07 21:23:56 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 82
+2026-12-07 21:23:58 [INFO] q96_optimizer.adb_client: ADB [334 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:01 [INFO] q96_optimizer.adb_client: ADB [498 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:04 [INFO] q96_optimizer.adb_client: ADB [302 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:07 [INFO] q96_optimizer.adb_client: ADB [243 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:10 [INFO] q96_optimizer.adb_client: ADB [254 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:13 [INFO] q96_optimizer.adb_client: ADB [786 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:16 [INFO] q96_optimizer.adb_client: ADB [653 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:19 [INFO] q96_optimizer.adb_client: ADB [415 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:22 [INFO] q96_optimizer.adb_client: ADB [486 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:25 [INFO] q96_optimizer.adb_client: ADB [163 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:28 [INFO] q96_optimizer.adb_client: ADB [382 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:31 [INFO] q96_optimizer.adb_client: ADB [419 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:34 [INFO] q96_optimizer.adb_client: ADB [206 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:36 [INFO] q96_optimizer.adb_client: ADB [85 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:40 [INFO] q96_optimizer.adb_client: ADB [519 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:42 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:45 [INFO] q96_optimizer.adb_client: ADB [119 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:48 [INFO] q96_optimizer.adb_client: ADB [124 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:52 [INFO] q96_optimizer.adb_client: ADB [274 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:55 [INFO] q96_optimizer.adb_client: ADB [137 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:24:58 [INFO] q96_optimizer.adb_client: ADB [344 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:00 [INFO] q96_optimizer.adb_client: ADB [102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:04 [INFO] q96_optimizer.adb_client: ADB [334 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:06 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:10 [INFO] q96_optimizer.adb_client: ADB [229 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:13 [INFO] q96_optimizer.adb_client: ADB [169 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:15 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:18 [INFO] q96_optimizer.adb_client: ADB [44 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:21 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:24 [INFO] q96_optimizer.adb_client: ADB [44 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:27 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:30 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:33 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:36 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:37 [INFO] q96_optimizer.adb_client: ADB [4007 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:25:38 [INFO] q96_optimizer.adb_client: ADB [1644 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:25:38 [INFO] q96_optimizer.adb_client: ADB [149 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:25:38 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:25:39 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:40 [INFO] q96_optimizer.adb_client: ADB [1433 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:25:42 [INFO] q96_optimizer.adb_client: ADB [125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:45 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:48 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:51 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:54 [INFO] q96_optimizer.adb_client: ADB [104 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:25:57 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:00 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:03 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:06 [INFO] q96_optimizer.adb_client: ADB [127 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:08 [INFO] q96_optimizer.adb_client: ADB [1908 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -s
+2026-12-07 21:26:09 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:10 [INFO] q96_optimizer.adb_client: ADB [1741 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell am force-stop com.dogusumit.softkeys2
+2026-12-07 21:26:12 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:12 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:13 [INFO] q96_optimizer.adb_client: ADB [1433 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:26:13 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:26:14 [INFO] q96_optimizer.adb_client: ADB [99 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:26:15 [INFO] q96_optimizer.adb_client: ADB [1428 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:26:15 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:18 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:21 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:24 [INFO] q96_optimizer.adb_client: ADB [60 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:25 [INFO] q96_optimizer.adb_client: ADB [1595 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell monkey -p ver3.ycntivi.off -c android.intent.category.LAUNCHER 1
+2026-12-07 21:26:26 [INFO] q96_optimizer.adb_client: ADB [1511 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:26:26 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:26:26 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:26:27 [INFO] q96_optimizer.adb_client: ADB [46 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:28 [INFO] q96_optimizer.adb_client: ADB [1965 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:26:30 [INFO] q96_optimizer.adb_client: ADB [44 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:33 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:36 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:39 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:42 [INFO] q96_optimizer.adb_client: ADB [135 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:45 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:47 [INFO] q96_optimizer.adb_client: ADB [1314 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:26:48 [INFO] q96_optimizer.adb_client: ADB [118 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:50 [INFO] q96_optimizer.adb_client: ADB [1085 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:26:51 [INFO] q96_optimizer.adb_client: ADB [1136 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:26:51 [INFO] q96_optimizer.adb_client: ADB [63 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:54 [INFO] q96_optimizer.adb_client: ADB [1158 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:26:54 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:57 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:26:58 [INFO] q96_optimizer.adb_client: ADB [1216 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:27:00 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:03 [INFO] q96_optimizer.adb_client: ADB [1098 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 22
+2026-12-07 21:27:03 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:06 [INFO] q96_optimizer.adb_client: ADB [123 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:09 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:10 [INFO] q96_optimizer.adb_client: ADB [1175 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:11 [INFO] q96_optimizer.adb_client: ADB [1094 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:12 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:13 [INFO] q96_optimizer.adb_client: ADB [1119 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:15 [INFO] q96_optimizer.adb_client: ADB [1112 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:15 [INFO] q96_optimizer.adb_client: ADB [73 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:16 [INFO] q96_optimizer.adb_client: ADB [1202 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:18 [INFO] q96_optimizer.adb_client: ADB [1082 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:18 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:20 [INFO] q96_optimizer.adb_client: ADB [1117 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:27:21 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:23 [INFO] q96_optimizer.adb_client: ADB [1175 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:27:24 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:27 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:30 [INFO] q96_optimizer.adb_client: ADB [72 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:34 [INFO] q96_optimizer.adb_client: ADB [201 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:37 [INFO] q96_optimizer.adb_client: ADB [154 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:39 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:42 [INFO] q96_optimizer.adb_client: ADB [3239 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:42 [INFO] q96_optimizer.adb_client: ADB [3840 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:42 [INFO] q96_optimizer.adb_client: ADB [2646 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:42 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:43 [INFO] q96_optimizer.adb_client: ADB [2461 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:46 [INFO] q96_optimizer.adb_client: ADB [414 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:49 [INFO] q96_optimizer.adb_client: ADB [434 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:51 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:54 [INFO] q96_optimizer.adb_client: ADB [3881 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:55 [INFO] q96_optimizer.adb_client: ADB [483 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:27:55 [INFO] q96_optimizer.adb_client: ADB [4151 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:55 [INFO] q96_optimizer.adb_client: ADB [3973 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 25
+2026-12-07 21:27:58 [INFO] q96_optimizer.adb_client: ADB [372 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:01 [INFO] q96_optimizer.adb_client: ADB [1044 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:04 [INFO] q96_optimizer.adb_client: ADB [502 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:07 [INFO] q96_optimizer.adb_client: ADB [452 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:10 [INFO] q96_optimizer.adb_client: ADB [159 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:13 [INFO] q96_optimizer.adb_client: ADB [149 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:15 [INFO] q96_optimizer.adb_client: ADB [92 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:19 [INFO] q96_optimizer.adb_client: ADB [201 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:21 [INFO] q96_optimizer.adb_client: ADB [76 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:24 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:27 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:30 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:33 [INFO] q96_optimizer.adb_client: ADB [60 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:36 [INFO] q96_optimizer.adb_client: ADB [78 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:40 [INFO] q96_optimizer.adb_client: ADB [154 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:42 [INFO] q96_optimizer.adb_client: ADB [72 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:46 [INFO] q96_optimizer.adb_client: ADB [198 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:48 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:52 [INFO] q96_optimizer.adb_client: ADB [155 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:54 [INFO] q96_optimizer.adb_client: ADB [125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:28:58 [INFO] q96_optimizer.adb_client: ADB [200 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:00 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:03 [INFO] q96_optimizer.adb_client: ADB [91 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:06 [INFO] q96_optimizer.adb_client: ADB [72 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:09 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:12 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:15 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:18 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:21 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:24 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:27 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:30 [INFO] q96_optimizer.adb_client: ADB [88 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:33 [INFO] q96_optimizer.adb_client: ADB [69 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:36 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:39 [INFO] q96_optimizer.adb_client: ADB [56 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:42 [INFO] q96_optimizer.adb_client: ADB [76 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:45 [INFO] q96_optimizer.adb_client: ADB [131 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:48 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:51 [INFO] q96_optimizer.adb_client: ADB [107 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:54 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:29:57 [INFO] q96_optimizer.adb_client: ADB [71 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:01 [INFO] q96_optimizer.adb_client: ADB [151 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:03 [INFO] q96_optimizer.adb_client: ADB [64 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:06 [INFO] q96_optimizer.adb_client: ADB [68 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:09 [INFO] q96_optimizer.adb_client: ADB [63 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:12 [INFO] q96_optimizer.adb_client: ADB [50 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:15 [INFO] q96_optimizer.adb_client: ADB [73 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:18 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:21 [INFO] q96_optimizer.adb_client: ADB [102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:24 [INFO] q96_optimizer.adb_client: ADB [50 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:27 [INFO] q96_optimizer.adb_client: ADB [63 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:30 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:33 [INFO] q96_optimizer.adb_client: ADB [115 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:36 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:39 [INFO] q96_optimizer.adb_client: ADB [125 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:42 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:45 [INFO] q96_optimizer.adb_client: ADB [56 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:48 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:51 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:54 [INFO] q96_optimizer.adb_client: ADB [76 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:30:57 [INFO] q96_optimizer.adb_client: ADB [60 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:00 [INFO] q96_optimizer.adb_client: ADB [67 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:03 [INFO] q96_optimizer.adb_client: ADB [107 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:06 [INFO] q96_optimizer.adb_client: ADB [97 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:09 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:12 [INFO] q96_optimizer.adb_client: ADB [92 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:15 [INFO] q96_optimizer.adb_client: ADB [53 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:18 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:21 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:24 [INFO] q96_optimizer.adb_client: ADB [70 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:27 [INFO] q96_optimizer.adb_client: ADB [77 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:30 [INFO] q96_optimizer.adb_client: ADB [75 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:33 [INFO] q96_optimizer.adb_client: ADB [71 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:36 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:39 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:42 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:45 [INFO] q96_optimizer.adb_client: ADB [108 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:48 [INFO] q96_optimizer.adb_client: ADB [70 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:51 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:54 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:31:57 [INFO] q96_optimizer.adb_client: ADB [121 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:00 [INFO] q96_optimizer.adb_client: ADB [75 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:03 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:06 [INFO] q96_optimizer.adb_client: ADB [82 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:09 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:13 [INFO] q96_optimizer.adb_client: ADB [167 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:15 [INFO] q96_optimizer.adb_client: ADB [102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:18 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:21 [INFO] q96_optimizer.adb_client: ADB [75 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:24 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:27 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:31 [INFO] q96_optimizer.adb_client: ADB [153 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:33 [INFO] q96_optimizer.adb_client: ADB [118 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:36 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:39 [INFO] q96_optimizer.adb_client: ADB [73 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:42 [INFO] q96_optimizer.adb_client: ADB [71 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:44 [INFO] q96_optimizer.adb_client: ADB [2600 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 82
+2026-12-07 21:32:45 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:48 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:52 [INFO] q96_optimizer.adb_client: ADB [227 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:54 [INFO] q96_optimizer.adb_client: ADB [69 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:32:58 [INFO] q96_optimizer.adb_client: ADB [309 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:00 [INFO] q96_optimizer.adb_client: ADB [21 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:33:00 [INFO] q96_optimizer.adb_client: ADB [20 ms] rc=0 cmd=/usr/bin/adb devices -l
+2026-12-07 21:33:00 [INFO] q96_optimizer.adb_client: ADB [156 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell getprop
+2026-12-07 21:33:00 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:01 [INFO] q96_optimizer.adb_client: ADB [1262 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm size
+2026-12-07 21:33:03 [INFO] q96_optimizer.adb_client: ADB [1415 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell wm density
+2026-12-07 21:33:03 [INFO] q96_optimizer.adb_client: ADB [150 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:33:03 [INFO] q96_optimizer.adb_client: ADB [111 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:04 [INFO] q96_optimizer.adb_client: ADB [179 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:05 [INFO] q96_optimizer.adb_client: ADB [1366 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:33:05 [INFO] q96_optimizer.adb_client: ADB [116 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:33:05 [INFO] q96_optimizer.adb_client: ADB [1522 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:33:05 [INFO] q96_optimizer.adb_client: ADB [91 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:33:05 [INFO] q96_optimizer.adb_client: ADB [1635 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 82
+2026-12-07 21:33:06 [INFO] q96_optimizer.adb_client: ADB [1326 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:33:06 [INFO] q96_optimizer.adb_client: ADB [107 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:07 [INFO] q96_optimizer.adb_client: ADB [1425 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 3
+2026-12-07 21:33:09 [INFO] q96_optimizer.adb_client: ADB [123 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:12 [INFO] q96_optimizer.adb_client: ADB [120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:15 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:18 [INFO] q96_optimizer.adb_client: ADB [151 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:18 [INFO] q96_optimizer.adb_client: ADB [113 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:22 [INFO] q96_optimizer.adb_client: ADB [157 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:24 [INFO] q96_optimizer.adb_client: ADB [101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:27 [INFO] q96_optimizer.adb_client: ADB [114 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:30 [INFO] q96_optimizer.adb_client: ADB [1191 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global window_animation_scale 0.0
+2026-12-07 21:33:30 [INFO] q96_optimizer.adb_client: ADB [41 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:31 [INFO] q96_optimizer.adb_client: ADB [1059 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global transition_animation_scale 0.0
+2026-12-07 21:33:32 [INFO] q96_optimizer.adb_client: ADB [1056 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings put global animator_duration_scale 0.0
+2026-12-07 21:33:33 [INFO] q96_optimizer.adb_client: ADB [1101 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings list global
+2026-12-07 21:33:33 [INFO] q96_optimizer.adb_client: ADB [80 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:36 [INFO] q96_optimizer.adb_client: ADB [105 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:39 [INFO] q96_optimizer.adb_client: ADB [93 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:42 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:45 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:48 [INFO] q96_optimizer.adb_client: ADB [65 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:50 [INFO] q96_optimizer.adb_client: ADB [1168 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -s
+2026-12-07 21:33:51 [INFO] q96_optimizer.adb_client: ADB [1128 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell am force-stop com.ytv.pronew
+2026-12-07 21:33:51 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:52 [INFO] q96_optimizer.adb_client: ADB [1088 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell am force-stop ver3.ycntivi.off
+2026-12-07 21:33:54 [INFO] q96_optimizer.adb_client: ADB [131 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:55 [INFO] q96_optimizer.adb_client: ADB [96 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:33:56 [INFO] q96_optimizer.adb_client: ADB [1121 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:33:56 [INFO] q96_optimizer.adb_client: ADB [79 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:33:56 [INFO] q96_optimizer.adb_client: ADB [70 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:33:57 [INFO] q96_optimizer.adb_client: ADB [1049 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:33:57 [INFO] q96_optimizer.adb_client: ADB [123 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:01 [INFO] q96_optimizer.adb_client: ADB [137 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:04 [INFO] q96_optimizer.adb_client: ADB [159 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:06 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:09 [INFO] q96_optimizer.adb_client: ADB [100 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:12 [INFO] q96_optimizer.adb_client: ADB [83 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:15 [INFO] q96_optimizer.adb_client: ADB [52 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:16 [INFO] q96_optimizer.adb_client: ADB [1163 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 22
+2026-12-07 21:34:18 [INFO] q96_optimizer.adb_client: ADB [91 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:21 [INFO] q96_optimizer.adb_client: ADB [90 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:24 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:27 [INFO] q96_optimizer.adb_client: ADB [119 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:30 [INFO] q96_optimizer.adb_client: ADB [48 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:32 [INFO] q96_optimizer.adb_client: ADB [1375 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell monkey -p ver3.ycntivi.off -c android.intent.category.LAUNCHER 1
+2026-12-07 21:34:33 [INFO] q96_optimizer.adb_client: ADB [1421 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell pm list packages -f -3
+2026-12-07 21:34:33 [INFO] q96_optimizer.adb_client: ADB [109 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell ps
+2026-12-07 21:34:33 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME
+2026-12-07 21:34:33 [INFO] q96_optimizer.adb_client: ADB [69 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:34 [INFO] q96_optimizer.adb_client: ADB [1238 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell settings get secure default_input_method
+2026-12-07 21:34:36 [INFO] q96_optimizer.adb_client: ADB [59 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:39 [INFO] q96_optimizer.adb_client: ADB [62 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:42 [INFO] q96_optimizer.adb_client: ADB [54 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:45 [INFO] q96_optimizer.adb_client: ADB [66 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:48 [INFO] q96_optimizer.adb_client: ADB [1114 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:48 [INFO] q96_optimizer.adb_client: ADB [95 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:50 [INFO] q96_optimizer.adb_client: ADB [1130 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:51 [INFO] q96_optimizer.adb_client: ADB [1124 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:51 [INFO] q96_optimizer.adb_client: ADB [110 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:53 [INFO] q96_optimizer.adb_client: ADB [1128 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:54 [INFO] q96_optimizer.adb_client: ADB [1120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:54 [INFO] q96_optimizer.adb_client: ADB [55 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:55 [INFO] q96_optimizer.adb_client: ADB [1120 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:57 [INFO] q96_optimizer.adb_client: ADB [1102 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:34:57 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:34:59 [INFO] q96_optimizer.adb_client: ADB [1096 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:35:00 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:02 [INFO] q96_optimizer.adb_client: ADB [1155 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:35:03 [INFO] q96_optimizer.adb_client: ADB [129 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:06 [INFO] q96_optimizer.adb_client: ADB [58 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:07 [INFO] q96_optimizer.adb_client: ADB [1514 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 20
+2026-12-07 21:35:09 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:10 [INFO] q96_optimizer.adb_client: ADB [1508 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:12 [INFO] q96_optimizer.adb_client: ADB [1425 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:12 [INFO] q96_optimizer.adb_client: ADB [44 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:14 [INFO] q96_optimizer.adb_client: ADB [1512 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:15 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:16 [INFO] q96_optimizer.adb_client: ADB [1227 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:18 [INFO] q96_optimizer.adb_client: ADB [1512 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:18 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:20 [INFO] q96_optimizer.adb_client: ADB [1534 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:21 [INFO] q96_optimizer.adb_client: ADB [122 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:23 [INFO] q96_optimizer.adb_client: ADB [1588 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 21
+2026-12-07 21:35:24 [INFO] q96_optimizer.adb_client: ADB [49 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:27 [INFO] q96_optimizer.adb_client: ADB [1581 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 23
+2026-12-07 21:35:28 [INFO] q96_optimizer.adb_client: ADB [240 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:30 [INFO] q96_optimizer.adb_client: ADB [51 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:33 [INFO] q96_optimizer.adb_client: ADB [76 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:37 [INFO] q96_optimizer.adb_client: ADB [447 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:40 [INFO] q96_optimizer.adb_client: ADB [627 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:42 [INFO] q96_optimizer.adb_client: ADB [135 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:46 [INFO] q96_optimizer.adb_client: ADB [291 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:49 [INFO] q96_optimizer.adb_client: ADB [854 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:49 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 24
+2026-12-07 21:35:49 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 24
+2026-12-07 21:35:52 [INFO] q96_optimizer.adb_client: ADB [500 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:53 [INFO] q96_optimizer.adb_client: ADB [7147 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 24
+2026-12-07 21:35:55 [INFO] q96_optimizer.adb_client: ADB [534 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:35:59 [WARNING] q96_optimizer.adb_client: ADB timeout (8s): /usr/bin/adb -s 192.168.1.11:5555 shell input keyevent 24
+2026-12-07 21:35:59 [WARNING] q96_optimizer.ui.main_window: ADB operation failed: ADB command timed out after 8s: shell input keyevent 24
+2026-12-07 21:35:59 [INFO] q96_optimizer.adb_client: ADB [1332 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:01 [INFO] q96_optimizer.adb_client: ADB [357 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:04 [INFO] q96_optimizer.adb_client: ADB [423 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:07 [INFO] q96_optimizer.adb_client: ADB [298 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:10 [INFO] q96_optimizer.adb_client: ADB [449 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:13 [INFO] q96_optimizer.adb_client: ADB [150 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:16 [INFO] q96_optimizer.adb_client: ADB [324 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:19 [INFO] q96_optimizer.adb_client: ADB [293 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:21 [INFO] q96_optimizer.adb_client: ADB [65 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:24 [INFO] q96_optimizer.adb_client: ADB [81 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:27 [INFO] q96_optimizer.adb_client: ADB [134 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:30 [INFO] q96_optimizer.adb_client: ADB [53 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:33 [INFO] q96_optimizer.adb_client: ADB [57 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:36 [INFO] q96_optimizer.adb_client: ADB [97 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:39 [INFO] q96_optimizer.adb_client: ADB [104 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:42 [INFO] q96_optimizer.adb_client: ADB [47 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:45 [INFO] q96_optimizer.adb_client: ADB [42 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:49 [INFO] q96_optimizer.adb_client: ADB [232 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:51 [INFO] q96_optimizer.adb_client: ADB [117 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:54 [INFO] q96_optimizer.adb_client: ADB [106 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:36:58 [INFO] q96_optimizer.adb_client: ADB [210 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:37:01 [INFO] q96_optimizer.adb_client: ADB [159 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:37:03 [INFO] q96_optimizer.adb_client: ADB [61 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo
+2026-12-07 21:37:06 [INFO] q96_optimizer.adb_client: ADB [103 ms] rc=0 cmd=/usr/bin/adb -s 192.168.1.11:5555 shell cat /proc/meminfo

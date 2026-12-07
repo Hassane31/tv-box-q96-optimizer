@@ -1,8 +1,9 @@
-"""Input validation helpers for ADB serials, targets, and Android package names."""
+"""Input validation helpers for ADB serials, targets, package names, APKs, and remote input."""
 
 from __future__ import annotations
 
 import re
+from pathlib import Path
 
 from .config import CRITICAL_SYSTEM_PACKAGES
 
@@ -65,3 +66,42 @@ def validate_wifi_target(target: str) -> str:
             raise ValueError(f"Port out of range (1-65535): {port}")
         return f"{host}:{port}"
     return f"{cleaned}:5555"
+
+
+def validate_remote_text(text: str, max_length: int = 256) -> str:
+    """Validate text destined for `adb shell input text`.
+
+    Rejects empty strings, control characters (newlines/NUL/tabs), and non-ASCII characters
+    that Android 7 `input text` KeyCharacterMap cannot synthesize reliably.
+    """
+    if not isinstance(text, str) or not text:
+        raise ValueError("Text input cannot be empty.")
+    if len(text) > max_length:
+        raise ValueError(f"Text input is too long (max {max_length} characters).")
+    for ch in text:
+        code = ord(ch)
+        if code < 32 or code > 126:
+            raise ValueError(
+                "Only printable ASCII characters (no newlines or non-ASCII symbols) are supported by Android 7 `input text`."
+            )
+    return text
+
+
+def validate_coordinates(x: int, y: int, max_w: int = 7680, max_h: int = 4320) -> tuple[int, int]:
+    """Validate screen tap/swipe integer coordinates."""
+    xi, yi = int(x), int(y)
+    if not (0 <= xi <= max_w and 0 <= yi <= max_h):
+        raise ValueError(f"Coordinates out of valid bounds: ({xi}, {yi})")
+    return xi, yi
+
+
+def validate_apk_path(path: str | Path) -> Path:
+    """Ensure the candidate APK path exists, is a regular file, and has a `.apk` suffix."""
+    p = Path(path).expanduser()
+    if not p.exists() or not p.is_file():
+        raise ValueError(f"APK file does not exist: {p}")
+    if p.suffix.lower() != ".apk":
+        raise ValueError(f"Selected file does not have a .apk extension: {p.name}")
+    if p.stat().st_size <= 0:
+        raise ValueError(f"APK file is empty: {p.name}")
+    return p.resolve()

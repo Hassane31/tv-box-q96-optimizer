@@ -36,9 +36,11 @@ class DeviceControlPage(QWidget):
 
         title_box = QVBoxLayout()
         title_box.setSpacing(4)
-        title = QLabel("Device Control & ADB Audit")
+        title = QLabel("Settings & Device Control")
         title.setProperty("role", "title")
-        subtitle = QLabel("Verify wireless ADB link, reconnect on drop, reboot safely, and audit every command")
+        subtitle = QLabel(
+            "Wireless ADB connection settings, TV Box power control, and executed ADB Command Audit Log"
+        )
         subtitle.setProperty("role", "subtitle")
         title_box.addWidget(title)
         title_box.addWidget(subtitle)
